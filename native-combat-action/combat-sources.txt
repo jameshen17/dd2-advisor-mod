@@ -1,0 +1,8 @@
+CombatOnly.cs
+NativeAdvisorBattle.cs
+NativeBattleJournal.cs
+NativeCombatAction.cs
+NativeCombatContext.cs
+NativeObservation.cs
+NativeObservedSelection.cs
+NativeRequestPolicy.cs

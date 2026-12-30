@@ -1,0 +1,42 @@
+# Local game files, saves and telemetry
+/local/
+/rules/
+/runs/
+/game-data/
+StreamingAssets/
+[Mm]anaged/
+[Dd]ecomp*/
+[Bb]ep[Ii]n[Ee]x/
+*.csv
+*.po
+*.jsonl
+*.log
+*.log.*
+*.bundle
+
+# Reproducible outputs and environments
+/target/
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Dd]ist/
+__pycache__/
+.venv*/
+*.pyd
+*.so
+*.dylib
+*.[dD][lL][lL]
+*.exe
+*.pdb
+*.nupkg
+*.whl
+
+# Private settings and credentials
+.env*
+*.local.*
+*.local
+*.user
+*.pem
+*.key
+*.pfx
+.DS_Store

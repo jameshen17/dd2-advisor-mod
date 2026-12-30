@@ -1,0 +1,5 @@
+战斗模拟器使用条件 / Combat simulator terms
+
+编译好的战斗模拟器可随本项目安装包免费使用和原样再分发。模拟器不提供源码，不附带任何担保，不在 MIT 许可范围内。
+
+As part of this project’s package, you may use the compiled combat simulator free of charge and redistribute it unchanged. The simulator is provided without source code or warranty and is excluded from the MIT License.

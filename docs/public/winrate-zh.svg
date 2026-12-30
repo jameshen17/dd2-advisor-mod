@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" role="img" aria-label="离线模拟胜率（固定队伍，不等于实际游玩胜率）">
+<rect width="900" height="570" rx="10" fill="#fcfcfb"/>
+<text x="20" y="30" font-family="system-ui, sans-serif" font-size="17" font-weight="600" fill="#0b0b0b">离线模拟胜率（固定队伍，不等于实际游玩胜率）</text>
+<circle cx="26" cy="54" r="5" fill="#9b998f"/>
+<text x="37" y="59" font-family="system-ui, sans-serif" font-size="13" fill="#52514e">改进前</text>
+<circle cx="136" cy="54" r="5" fill="#2a78d6"/>
+<text x="147" y="59" font-family="system-ui, sans-serif" font-size="13" fill="#52514e">现行打法</text>
+<line x1="300" y1="72" x2="300" y2="528" stroke="#e4e2dc" stroke-width="1"/>
+<text x="300" y="550" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65">0%</text>
+<line x1="415" y1="72" x2="415" y2="528" stroke="#e4e2dc" stroke-width="1"/>
+<text x="415" y="550" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65">25%</text>
+<line x1="530" y1="72" x2="530" y2="528" stroke="#e4e2dc" stroke-width="1"/>
+<text x="530" y="550" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65">50%</text>
+<line x1="645" y1="72" x2="645" y2="528" stroke="#e4e2dc" stroke-width="1"/>
+<text x="645" y="550" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65">75%</text>
+<line x1="760" y1="72" x2="760" y2="528" stroke="#e4e2dc" stroke-width="1"/>
+<text x="760" y="550" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65">100%</text>
+<text x="286" y="90" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第一章 否认 · 首领</text>
+<line x1="748.5" y1="86" x2="760.0" y2="86" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="748.5" cy="86" r="5" fill="#9b998f"/>
+<circle cx="760.0" cy="86" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="90" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">98% → 100%</text>
+<text x="286" y="120" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第一章 否认 · 首领（独立复测）</text>
+<line x1="620.5" y1="116" x2="668.4" y2="116" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="620.5" cy="116" r="5" fill="#9b998f"/>
+<circle cx="668.4" cy="116" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="120" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">70% → 80%</text>
+<text x="286" y="150" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第二章 愤恨 · 首领</text>
+<circle cx="682.4" cy="146" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="150" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">83%</text>
+<text x="286" y="180" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第三章 执迷 · 首领</text>
+<circle cx="567.4" cy="176" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="180" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">58%</text>
+<text x="286" y="210" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第三章 执迷 · 首领（另一批种子）</text>
+<circle cx="556.8" cy="206" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="210" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">56%</text>
+<text x="286" y="240" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第三章 执迷 · 普通战</text>
+<line x1="759.2" y1="236" x2="759.6" y2="236" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="759.2" cy="236" r="5" fill="#9b998f"/>
+<circle cx="759.6" cy="236" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="240" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">99.8% → 99.9%</text>
+<text x="286" y="270" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第四章 野心 · 首领</text>
+<line x1="451.8" y1="266" x2="516.2" y2="266" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="451.8" cy="266" r="5" fill="#9b998f"/>
+<circle cx="516.2" cy="266" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="270" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">33% → 47%</text>
+<text x="286" y="300" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第五章 懦弱 · 首领</text>
+<line x1="388.1" y1="296" x2="403.1" y2="296" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="388.1" cy="296" r="5" fill="#9b998f"/>
+<circle cx="403.1" cy="296" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="300" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">19% → 22%</text>
+<text x="286" y="330" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">第五章 懦弱 · 首领（独立复测）</text>
+<line x1="390.3" y1="326" x2="409.0" y2="326" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="390.3" cy="326" r="5" fill="#9b998f"/>
+<circle cx="409.0" cy="326" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="330" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">20% → 24%</text>
+<text x="286" y="360" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">守关 · 典范</text>
+<circle cx="303.8" cy="356" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="360" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">1%</text>
+<text x="286" y="390" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">守关 · 枢机</text>
+<circle cx="744.7" cy="386" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="390" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">97%</text>
+<text x="286" y="420" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">守关 · 枢机（更长的愤恨）</text>
+<circle cx="622.0" cy="416" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="420" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">70%</text>
+<text x="286" y="450" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">巢穴 · 连打 3 场</text>
+<line x1="352.4" y1="446" x2="362.1" y2="446" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="352.4" cy="446" r="5" fill="#9b998f"/>
+<circle cx="362.1" cy="446" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="450" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">11% → 14%</text>
+<text x="286" y="480" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">巢穴 · 连打 3 场（独立复测）</text>
+<line x1="352.0" y1="476" x2="363.9" y2="476" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="352.0" cy="476" r="5" fill="#9b998f"/>
+<circle cx="363.9" cy="476" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="480" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">11% → 14%</text>
+<text x="286" y="510" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="end" fill="#0b0b0b">巢穴 · 执迷章专项</text>
+<line x1="371.3" y1="506" x2="370.7" y2="506" stroke="#c3c1b8" stroke-width="3"/>
+<circle cx="371.3" cy="506" r="5" fill="#9b998f"/>
+<circle cx="370.7" cy="506" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="778" y="510" font-family="system-ui, sans-serif" font-size="12.5" fill="#0b0b0b">16% → 15%</text>
+</svg>

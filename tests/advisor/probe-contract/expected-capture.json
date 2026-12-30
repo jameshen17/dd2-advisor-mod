@@ -1,0 +1,223 @@
+{
+  "legal": [
+    {
+      "skill": "pass_stress",
+      "action": "pass",
+      "targets": [
+        11
+      ],
+      "forced": false,
+      "auto_self": true
+    },
+    {
+      "skill": "strike",
+      "action": "strike",
+      "targets": [
+        22
+      ],
+      "forced": true,
+      "auto_self": false
+    },
+    {
+      "skill": "item_skill",
+      "action": "item:free_item",
+      "targets": [
+        11,
+        12
+      ],
+      "forced": false,
+      "auto_self": false
+    }
+  ],
+  "scenario": {
+    "m_BattleConfigurations": [
+      "wave_1",
+      "wave_2"
+    ],
+    "m_CurrentBattleConfigurationIndex": 1,
+    "m_AdditionalBattleConfiguration": "reinforce",
+    "m_IsExpeditionBoss": true,
+    "m_NodeSubType": "fixture_altar"
+  },
+  "coach_risk": {
+    "heroes": [
+      {
+        "actor": 11,
+        "alive": true,
+        "hp": 0.0,
+        "max_hp": 30.0,
+        "stress": 4.0,
+        "deaths_door": true
+      },
+      {
+        "actor": 12,
+        "alive": true,
+        "hp": 0.0,
+        "max_hp": 30.0,
+        "stress": 0.0,
+        "deaths_door": false
+      }
+    ],
+    "enemy_ids": [
+      "enemy"
+    ],
+    "enemy_tags": [
+      [
+        "cultist",
+        "ranged"
+      ]
+    ]
+  },
+  "actors": {
+    "ActorGUID11": {
+      "m_CombatSkills": [],
+      "m_SkillCooldowns": [],
+      "m_SkillUseHistory": [],
+      "m_SkillReceivedHistory": [],
+      "m_IsLiving": true,
+      "m_RoundCount": 1,
+      "m_Hp": 0.0,
+      "m_Stress": 4.0,
+      "front_rank": 0,
+      "size": 1,
+      "max_hp": 30.0,
+      "current_hp": 0.0,
+      "displayed_hp": 0.0,
+      "TokenContainer": [],
+      "BuffContainer": [],
+      "DotContainer": [],
+      "QuirkContainer": [],
+      "actor_path": null,
+      "boss_modifier": null,
+      "combat_inventory": {
+        "m_items": [
+          {
+            "def": "free_item",
+            "qty": 2
+          }
+        ]
+      },
+      "trinket_inventory": {
+        "m_items": []
+      },
+      "m_ActorDataIds": [
+        "hero"
+      ],
+      "stagecoach_flame_buffs": []
+    },
+    "ActorGUID12": {
+      "m_CombatSkills": [],
+      "m_SkillCooldowns": [],
+      "m_SkillUseHistory": [],
+      "m_SkillReceivedHistory": [],
+      "m_IsLiving": true,
+      "m_RoundCount": 1,
+      "m_Hp": 0.0,
+      "m_Stress": 0.0,
+      "front_rank": 1,
+      "size": 1,
+      "max_hp": 30.0,
+      "current_hp": 0.0,
+      "displayed_hp": 0.0,
+      "TokenContainer": [],
+      "BuffContainer": [],
+      "DotContainer": [],
+      "QuirkContainer": [],
+      "actor_path": null,
+      "boss_modifier": null,
+      "combat_inventory": {
+        "m_items": []
+      },
+      "trinket_inventory": {
+        "m_items": []
+      },
+      "m_ActorDataIds": [
+        "other"
+      ],
+      "stagecoach_flame_buffs": []
+    },
+    "ActorGUID22": {
+      "m_CombatSkills": [],
+      "m_SkillCooldowns": [],
+      "m_SkillUseHistory": [],
+      "m_SkillReceivedHistory": [],
+      "m_IsLiving": true,
+      "m_RoundCount": 1,
+      "m_Hp": 16.5,
+      "m_Stress": 0.0,
+      "front_rank": 0,
+      "size": 1,
+      "max_hp": 30.0,
+      "current_hp": 17.0,
+      "displayed_hp": 47.0,
+      "TokenContainer": [],
+      "BuffContainer": [],
+      "DotContainer": [],
+      "QuirkContainer": [],
+      "actor_path": null,
+      "boss_modifier": null,
+      "combat_inventory": {
+        "m_items": []
+      },
+      "trinket_inventory": {
+        "m_items": []
+      },
+      "m_ActorDataIds": [
+        "enemy"
+      ]
+    }
+  },
+  "combat_guid": "11111111111111111111111111111111",
+  "round": 2,
+  "turn": 0,
+  "actor": 11,
+  "total_turns": 7,
+  "action_generation": 1,
+  "action_step": 0,
+  "combat": {
+    "teams": {
+      "teams": [
+        {
+          "m_TeamIndex": 0,
+          "actors": [
+            11,
+            12
+          ],
+          "summon_controller": {}
+        },
+        {
+          "m_TeamIndex": 1,
+          "actors": [
+            22
+          ],
+          "summon_controller": {}
+        }
+      ]
+    },
+    "turn_order": {
+      "m_Round": 2,
+      "m_CurrentTurn": 0,
+      "m_TotalTurns": 7,
+      "m_TurnOrder": [
+        {
+          "m_ActorGuid": 11,
+          "m_TurnType": "roll"
+        }
+      ]
+    },
+    "m_BattleModifier": null
+  },
+  "context": {
+    "torch": 60,
+    "torch_group": "brain",
+    "equipped_stagecoach_items": null,
+    "items": [],
+    "ctx": {
+      "biome": "",
+      "typical": 3,
+      "boss": "brain",
+      "node": "Combat",
+      "doom_reset_count": null
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>DD2CombatProbe</AssemblyName>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <Target Name="GenerateProbeVersion" BeforeTargets="CoreCompile">
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)/generate-probe-version.ps1&quot; -Output &quot;$(IntermediateOutputPath)ProbeVersion.cs&quot;"/>
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)/compatibility/generate.ps1&quot; -Output &quot;$(IntermediateOutputPath)Reviewed.cs&quot;"/>
+    <ItemGroup>
+      <Compile Include="$(IntermediateOutputPath)Reviewed.cs" />
+      <Compile Include="$(IntermediateOutputPath)ProbeVersion.cs" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <Reference Include="IronCrown" HintPath="$(GameManaged)/IronCrown.dll" Private="false"/>
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(GameManaged)/UnityEngine.CoreModule.dll" Private="false"/>
+    <Reference Include="UnityEngine" HintPath="$(GameManaged)/UnityEngine.dll" Private="false"/>
+    <Reference Include="LoadingSequencer" HintPath="$(GameManaged)/LoadingSequencer.dll" Private="false"/>
+    <Reference Include="Newtonsoft.Json" HintPath="$(GameManaged)/Newtonsoft.Json.dll" Private="false"/>
+    <Reference Include="BepInEx" HintPath="$(BepInExCore)/BepInEx.dll" Private="false"/>
+    <Reference Include="0Harmony" HintPath="$(BepInExCore)/0Harmony.dll" Private="false"/>
+  </ItemGroup>
+</Project>

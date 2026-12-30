@@ -1,0 +1,24 @@
+name: 游戏更新后不可用 / Stopped working after a game update
+description: "Steam 更新后，顾问无法加载、读取战斗或给出建议。 / The advisor does not load, read combat or give advice after a Steam update."
+title: "[游戏更新] "
+body:
+  - type: markdown
+    attributes:
+      value: "如顾问提供问题记录导出，请附上你检查过的记录。请勿上传存档、账号、令牌或含个人路径的原始日志。 / Attach a reviewed issue export if available. Keep saves, account details, tokens and raw logs with personal paths private."
+  - type: input
+    id: builds
+    attributes:
+      label: "更新前后的 Steam 游戏构建号和顾问版本 / Steam game build before and after the update, and advisor version"
+    validations:
+      required: true
+  - type: textarea
+    id: symptoms
+    attributes:
+      label: "更新后哪些功能受影响？ / What stopped working after the update?"
+      description: "例如面板不出现、连接不上、显示无建议，或自动出招停住。 / Examples include no panel, a connection failure, no advice or automatic actions stopping."
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: "脱敏的问题记录（可选） / Redacted issue export (optional)"

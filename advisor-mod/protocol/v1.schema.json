@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DD2 Advisor decision envelope",
+  "type": "object",
+  "required": ["v","type","session","epoch","key","ping"],
+  "properties": {
+    "v": {"const": 1},
+    "type": {"enum": ["context","pending","advice","blocked","revoke"]},
+    "session": {"type":"string","minLength":1,"maxLength":128},
+    "epoch": {"type":"integer","minimum":1},
+    "key": {"type":"string","minLength":1,"maxLength":256},
+    "ping": {"type":"integer","minimum":1},
+    "fingerprint": {"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "job": {"type":"integer","minimum":1,"maximum":9223372036854775807},
+    "rev": {"type":"integer","minimum":1,"maximum":2},
+    "stage": {"enum":["initial","final"]},
+    "actor": {"type":"integer","minimum":1,"maximum":4294967295},
+    "target": {"type":"integer","minimum":1,"maximum":4294967295},
+    "skill": {"type":"string","minLength":1,"maxLength":128},
+    "actorName": {"type":"string","minLength":1,"maxLength":256},
+    "targetName": {"type":"string","minLength":1,"maxLength":256},
+    "skillName": {"type":"string","minLength":1,"maxLength":256},
+    "explanation": {"type":"string","minLength":1,"maxLength":256},
+    "reason": {"type":"string","minLength":1,"maxLength":128},
+    "selected": {"type":"string","maxLength":128},
+    "action": {"type":"string","minLength":1,"maxLength":128},
+    "item": {"type":"boolean"},
+    "lockDecision": {"type":"boolean"},
+    "partialActions": {"type":"boolean"},
+    "alternate": {
+      "type":"object",
+      "required":["skillName","targetName","win"],
+      "properties":{
+        "skillName":{"type":"string","minLength":1,"maxLength":256},
+        "targetName":{"type":"string","maxLength":256},
+        "win":{"type":"number","minimum":0,"maximum":1}
+      }
+    },
+    "forecast": {
+      "type":"object",
+      "required":["samples","win"],
+      "properties":{
+        "samples":{"type":"integer","minimum":1,"maximum":100000},
+        "win":{"type":"number","minimum":0,"maximum":1},
+        "clean":{"type":"number","minimum":0,"maximum":1},
+        "anyDeath":{"type":"number","minimum":0,"maximum":1},
+        "hp":{"type":"number","minimum":0,"maximum":1},
+        "stress":{"type":"number","minimum":0,"maximum":1},
+        "rounds":{"type":"number","minimum":0,"maximum":400}
+      }
+    }
+  },
+  "allOf":[
+    {"if":{"required":["item"]},"then":{"required":["action"]}},
+    {"if":{"required":["forecast"]},"then":{"anyOf":[{"required":["stage"],"properties":{"stage":{"const":"final"}}},{"required":["stage","lockDecision"],"properties":{"stage":{"const":"initial"},"lockDecision":{"const":true}}}]}},
+    {"if":{"required":["action"],"properties":{"stage":{"const":"initial"}}},"then":{"properties":{"reason":{"const":"policy"}}}},
+    {"if":{"properties":{"type":{"const":"advice"}}},"then":{"required":["rev","stage","actor","target","skill","reason"]}},
+    {"if":{"properties":{"type":{"const":"blocked"}}},"then":{"required":["reason"]}},
+    {"if":{"properties":{"type":{"const":"context"}}},"then":{"required":["selected"]}}
+  ]
+}

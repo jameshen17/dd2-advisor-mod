@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-30",
+  "rows": [
+    {
+      "id": "denial",
+      "wins": 200,
+      "trials": 200,
+      "conditions": [
+        "小丑队和鞭笞者队，带伤合成开局，否认与加长否认",
+        "Jester and Flagellant parties, synthetic injured starts, Denial and extended Denial"
+      ],
+      "control": 195,
+      "chapter": [
+        "第一章 否认",
+        "Denial"
+      ],
+      "fight": [
+        "首领",
+        "Boss"
+      ]
+    },
+    {
+      "id": "denial-retest",
+      "wins": 177,
+      "control": 154,
+      "trials": 221,
+      "conditions": [
+        "独立种子，8 支队伍、9 种状态",
+        "Independent seeds, 8 parties and 9 conditions"
+      ],
+      "chapter": [
+        "第一章 否认",
+        "Denial"
+      ],
+      "fight": [
+        "首领（独立复测）",
+        "Boss (independent retest)"
+      ]
+    },
+    {
+      "id": "resentment",
+      "wins": 133,
+      "trials": 160,
+      "conditions": [
+        "小丑队与鞭笞者队，各含满血和带伤起点",
+        "Jester and Flagellant parties, each with full-health and injured starts"
+      ],
+      "chapter": [
+        "第二章 愤恨",
+        "Resentment"
+      ],
+      "fight": [
+        "首领",
+        "Boss"
+      ]
+    },
+    {
+      "id": "obsession-measure",
+      "wins": 93,
+      "trials": 160,
+      "conditions": [
+        "小丑队与鞭笞者队，各含满血和带伤起点",
+        "Jester and Flagellant parties, each with full-health and injured starts"
+      ],
+      "chapter": [
+        "第三章 执迷",
+        "Obsession"
+      ],
+      "fight": [
+        "首领",
+        "Boss"
+      ]
+    },
+    {
+      "id": "obsession-confirm",
+      "wins": 134,
+      "trials": 240,
+      "conditions": [
+        "同样 4 类起点；独立种子，原打法",
+        "Same 4 categories, independent seeds, original strategy"
+      ],
+      "chapter": [
+        "第三章 执迷",
+        "Obsession"
+      ],
+      "fight": [
+        "首领（另一批种子）",
+        "Boss (second seed batch)"
+      ]
+    },
+    {
+      "id": "regular",
+      "wins": 5995,
+      "trials": 6000,
+      "conditions": [
+        "执迷普通战，固定四人队，15 个固定起点，每点 400 个配对种子；采用改排序",
+        "Obsession regular fights, one fixed four-hero party, 15 fixed starts and 400 paired seeds per start; revised ranking adopted"
+      ],
+      "clean": 5718,
+      "control": 5989,
+      "control_clean": 5644,
+      "chapter": [
+        "第三章 执迷",
+        "Obsession"
+      ],
+      "fight": [
+        "普通战",
+        "Regular fights"
+      ]
+    },
+    {
+      "id": "ambition",
+      "wins": 282,
+      "trials": 600,
+      "conditions": [
+        "小丑队、鞭笞者队与全漫游者队，各含满血和带伤起点；配对",
+        "Jester, Flagellant and all-Wanderer parties, each with full-health and injured starts; paired"
+      ],
+      "control": 198,
+      "chapter": [
+        "第四章 野心",
+        "Ambition"
+      ],
+      "fight": [
+        "首领",
+        "Boss"
+      ]
+    },
+    {
+      "id": "cowardice",
+      "wins": 50,
+      "trials": 240,
+      "conditions": [
+        "鞭笞者决斗队与全漫游者续航队，各含满血和带伤起点；模拟按策略选人，实机由玩家自行点选，可能不同。两个早期版本的对比，不是现行打法，模拟胜场 17 → 50（240 对）",
+        "Flagellant duel and all-Wanderer sustain parties, each with full-health and injured starts; the simulation picks by strategy, while players make their own choices. Compares two earlier versions, not the current strategy; simulated wins went from 17 to 50 (240 pairs)"
+      ],
+      "control": 17,
+      "chapter": [
+        "第五章 懦弱",
+        "Cowardice"
+      ],
+      "fight": [
+        "首领（两个早期版本对比）",
+        "Boss (two earlier versions)"
+      ],
+      "home": false
+    },
+    {
+      "id": "cowardice-final",
+      "trials": 2600,
+      "control": 498,
+      "wins": 583,
+      "conditions": [
+        "强盗、野蛮人、瘟疫医生、鞭笞者的两种固定配置，各有满血与带伤开局；模拟按策略选决斗者",
+        "Two fixed builds of Highwayman, Hellion, Plague Doctor and Flagellant, each at full health and injured; the simulation picks the duelist by strategy"
+      ],
+      "chapter": [
+        "第五章 懦弱",
+        "Cowardice"
+      ],
+      "fight": [
+        "首领",
+        "Boss"
+      ]
+    },
+    {
+      "id": "cowardice-retest",
+      "trials": 1600,
+      "control": 314,
+      "wins": 379,
+      "conditions": [
+        "强盗、野蛮人、瘟疫医生、鞭笞者的两种固定配置，各有满血与带伤开局；模拟按策略选决斗者",
+        "Two fixed builds of Highwayman, Hellion, Plague Doctor and Flagellant, each at full health and injured; the simulation picks the duelist by strategy"
+      ],
+      "chapter": [
+        "第五章 懦弱",
+        "Cowardice"
+      ],
+      "fight": [
+        "首领（独立复测）",
+        "Boss (independent retest)"
+      ]
+    },
+    {
+      "id": "exemplar",
+      "trials": 120,
+      "wins": 1,
+      "conditions": [
+        "固定 3 队、中等伤势、无外加装备；现行打法离线模拟，未覆盖全部守关组合",
+        "3 fixed parties, moderate injuries, no added equipment; offline simulation of current strategy, without covering all guardian combinations"
+      ],
+      "chapter": [
+        "守关",
+        "Guardians"
+      ],
+      "fight": [
+        "典范",
+        "Exemplar"
+      ]
+    },
+    {
+      "id": "cardinal",
+      "trials": 120,
+      "wins": 116,
+      "conditions": [
+        "固定 3 队、中等伤势、无外加装备；现行打法离线模拟，未覆盖全部守关组合。不含更长的愤恨第三区",
+        "3 fixed parties, moderate injuries, no added equipment; offline simulation of the current strategy, without covering all guardian combinations. Excludes the third region of the longer Resentment chapter"
+      ],
+      "chapter": [
+        "守关",
+        "Guardians"
+      ],
+      "fight": [
+        "枢机",
+        "Cardinal"
+      ]
+    },
+    {
+      "id": "cardinal-long",
+      "wins": 21,
+      "trials": 30,
+      "conditions": [
+        "固定 3 队、中等伤势、无外加装备；现行打法离线模拟，只含更长的愤恨第三区，单独统计，样本少",
+        "3 fixed parties, moderate injuries, no added equipment; offline simulation of the current strategy, only the third region of the longer Resentment chapter, counted separately, small sample"
+      ],
+      "chapter": [
+        "守关",
+        "Guardians"
+      ],
+      "fight": [
+        "枢机（更长的愤恨）",
+        "Cardinal (extended Resentment)"
+      ]
+    },
+    {
+      "id": "lair",
+      "wins": 486,
+      "trials": 3600,
+      "conditions": [
+        "无饰品、固定补给，尝试连胜 3 战的压力测试；4 地、5 类章节、3 队、3 档状态",
+        "No trinkets, fixed supplies, stress test attempting to win 3 fights in a row; 4 regions, 5 chapter groups, 3 parties and 3 condition bands"
+      ],
+      "control": 410,
+      "chapter": [
+        "巢穴",
+        "Lairs"
+      ],
+      "fight": [
+        "连打 3 场",
+        "3 fights in a row"
+      ]
+    },
+    {
+      "id": "lair-retest",
+      "trials": 1079,
+      "control": 122,
+      "wins": 150,
+      "conditions": [
+        "无饰品、固定补给，尝试连胜 3 战的压力测试；另有 1 对未决",
+        "No trinkets, fixed supplies, stress test attempting to win 3 fights in a row; 1 additional pair unresolved"
+      ],
+      "chapter": [
+        "巢穴",
+        "Lairs"
+      ],
+      "fight": [
+        "连打 3 场（独立复测）",
+        "3 fights in a row (retest)"
+      ]
+    },
+    {
+      "id": "lair-obsession",
+      "trials": 3600,
+      "control": 558,
+      "wins": 553,
+      "conditions": [
+        "无饰品、固定补给，尝试连胜 3 战的压力测试；单独统计",
+        "No trinkets, fixed supplies, stress test attempting to win 3 fights in a row; analyzed separately"
+      ],
+      "chapter": [
+        "巢穴",
+        "Lairs"
+      ],
+      "fight": [
+        "执迷章专项",
+        "Obsession chapter only"
+      ]
+    }
+  ],
+  "advisor_release": "0.2.0"
+}

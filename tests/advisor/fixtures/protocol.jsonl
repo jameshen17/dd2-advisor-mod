@@ -1,0 +1,5 @@
+{"v":1,"type":"advice","session":"test","epoch":1,"key":"a","ping":1,"rev":1,"stage":"initial","actor":12,"target":31,"skill":"test_skill","reason":"initial"}
+{"v":2,"type":"pending","session":"test","epoch":1,"key":"a","ping":1}
+{"v":1,"type":"pending","session":"test","epoch":1,"key":"a","ping":1,"extra":{"x":1,"x":2}}
+{"v":1,"type":"intent","session":"test","epoch":1,"key":"a","ping":1}
+{"v":1,"type":"advice","session":"test","epoch":1,"key":"a","ping":1,"rev":1,"stage":"final","actor":12,"target":31,"skill":"test_skill","reason":"initial"}

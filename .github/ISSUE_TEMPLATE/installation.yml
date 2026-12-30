@@ -1,0 +1,24 @@
+name: 安装问题 / Installation issue
+description: "安装、升级、启动或回退遇到问题。 / Problems during installation, upgrade, launch or rollback."
+title: "[安装] "
+body:
+  - type: markdown
+    attributes:
+      value: "请先查看安装说明。如顾问提供问题记录导出，请附上你检查过的记录。请勿上传存档、账号、令牌或含个人路径的原始日志。 / Check the installation guide first. Attach a reviewed issue export if available. Keep saves, account details, tokens and raw logs with personal paths private."
+  - type: input
+    id: versions
+    attributes:
+      label: "Windows、Steam 游戏和顾问版本 / Windows version, Steam game build and advisor version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "进行了哪些步骤，哪里停了？ / What steps did you try and where did you get stuck?"
+      description: "请注明首次安装、升级、启动或回退，并提供预期结果和可公开的错误文字。 / Say whether this is an install, upgrade, launch or rollback. Include the expected result and shareable error text."
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: "脱敏的问题记录（可选） / Redacted issue export (optional)"

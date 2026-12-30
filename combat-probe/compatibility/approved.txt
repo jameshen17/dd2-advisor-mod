@@ -1,0 +1,61 @@
+action|Assets.Code.Actor.ActorInstance::SetSelectedSkill|instance System.Void Assets.Code.Actor.ActorInstance::SetSelectedSkill(System.String)
+action|Assets.Code.Actor.Events.EventSelectActor::Trigger|static System.Void Assets.Code.Actor.Events.EventSelectActor::Trigger(System.UInt32,System.Boolean)
+action|Assets.Code.Combat.Events.EventBattlePass::Trigger|static System.Void Assets.Code.Combat.Events.EventBattlePass::Trigger(System.UInt32)
+game|mvid|c8627dd8-3822-4311-9403-8920d40a2892
+game|sha256|dd97e30f2f37e2a287633ab322b8fd18bcfe9e240903713a5c2ae00c894692e6
+plugin|advisor|0.2.0
+plugin|native|0.2.0
+plugin|probe|0.2.0
+protocol|advisor|1
+protocol|native|2
+protocol|probe|1
+read|Assets.Code.Actor.ActorBhv::m_CachedActorInstance|instance Assets.Code.Actor.ActorInstance Assets.Code.Actor.ActorBhv::m_CachedActorInstance
+read|Assets.Code.Actor.ActorInstance::ApplyStressDamage|instance System.Void Assets.Code.Actor.ActorInstance::ApplyStressDamage(System.Single,System.Boolean,Assets.Code.Source.SourceType,System.String,System.UInt32)
+read|Assets.Code.Actor.ActorInstance::get_DeathActorDataId|instance System.String Assets.Code.Actor.ActorInstance::get_DeathActorDataId()
+read|Assets.Code.Actor.ActorInstance::m_RoundCount|instance System.Int32 Assets.Code.Actor.ActorInstance::m_RoundCount
+read|Assets.Code.Actor.Events.EventActorDeath::Trigger|static System.Void Assets.Code.Actor.Events.EventActorDeath::Trigger(System.Collections.Generic.IReadOnlyList`1<System.UInt32>,System.UInt32,System.String,Assets.Code.Actor.DeathType,Assets.Code.Source.SourceType,System.Collections.Generic.IReadOnlyList`1<System.String>,System.Single,System.Boolean,System.Int32)
+read|Assets.Code.Actor.Events.EventActorHealthDamage::Trigger|static System.Void Assets.Code.Actor.Events.EventActorHealthDamage::Trigger(System.UInt32,System.Int32,System.Single,System.Boolean,System.Boolean,Assets.Code.Actor.ActorHealthDamageCalculation,Assets.Code.Source.SourceType,System.Collections.Generic.IReadOnlyList`1<System.String>,System.Boolean)
+read|Assets.Code.Actor.Events.EventActorHealthHeal::Trigger|static System.Void Assets.Code.Actor.Events.EventActorHealthHeal::Trigger(System.UInt32,System.Int32,System.Single,System.Single,System.Boolean,Assets.Code.Source.SourceType,System.Boolean)
+read|Assets.Code.Actor.ResourceActor::get_DataClassId|instance System.String Assets.Code.Actor.ResourceActor::get_DataClassId()
+read|Assets.Code.Actor.ResourceActor::m_DeathClassResource|instance Assets.Code.Actor.ResourceActor Assets.Code.Actor.ResourceActor::m_DeathClassResource
+read|Assets.Code.Combat.Battle::Destroy|instance System.Void Assets.Code.Combat.Battle::Destroy(Assets.Code.Combat.BattleResult)
+read|Assets.Code.Combat.BattleStateMachine::HandleEventBattlePass|instance System.Void Assets.Code.Combat.BattleStateMachine::HandleEventBattlePass(Assets.Code.Combat.Events.EventBattlePass)
+read|Assets.Code.Combat.BattleStateMachine::HandleEventSelectActor|instance System.Void Assets.Code.Combat.BattleStateMachine::HandleEventSelectActor(Assets.Code.Actor.Events.EventSelectActor)
+read|Assets.Code.Combat.BattleStateMachine::SetState|instance System.Void Assets.Code.Combat.BattleStateMachine::SetState(Assets.Code.Combat.BattleState)
+read|Assets.Code.Combat.BattleStateMachine::m_BattleTeams|instance Assets.Code.Combat.BattleTeams Assets.Code.Combat.BattleStateMachine::m_BattleTeams
+read|Assets.Code.Combat.BattleStateMachine::m_BattleTurnOrder|instance Assets.Code.Combat.BattleTurnOrder Assets.Code.Combat.BattleStateMachine::m_BattleTurnOrder
+read|Assets.Code.Combat.BattleTurnOrder::m_CurrentTurn|instance System.Int32 Assets.Code.Combat.BattleTurnOrder::m_CurrentTurn
+read|Assets.Code.Combat.BattleTurnOrder::m_Round|instance System.Int32 Assets.Code.Combat.BattleTurnOrder::m_Round
+read|Assets.Code.Combat.BattleTurnOrder::m_TotalTurns|instance System.Int32 Assets.Code.Combat.BattleTurnOrder::m_TotalTurns
+read|Assets.Code.Combat.BattleTurnOrder::m_TurnOrder|instance System.Collections.Generic.List`1<Assets.Code.Combat.BattleTurnOrderElement> Assets.Code.Combat.BattleTurnOrder::m_TurnOrder
+read|Assets.Code.Combat.Events.EventBattleExit::Trigger|static System.Void Assets.Code.Combat.Events.EventBattleExit::Trigger()
+read|Assets.Code.Combat.Events.EventBattleResult::Trigger|static System.Void Assets.Code.Combat.Events.EventBattleResult::Trigger(Assets.Code.Combat.BattleResult)
+read|Assets.Code.Combat.Events.EventStressHeal::Trigger|static System.Void Assets.Code.Combat.Events.EventStressHeal::Trigger(System.UInt32,System.Int32,System.Single,Assets.Code.Source.SourceType)
+read|Assets.Code.Combat.Team::m_SummonController|instance Assets.Code.Combat.Summon.SummonController Assets.Code.Combat.Team::m_SummonController
+read|Assets.Code.Map.MapMgrBhv::m_map|instance Assets.Code.Map.Map Assets.Code.Map.MapMgrBhv::m_map
+read|Assets.Code.Mod.ModInfo::id|instance System.UInt64 Assets.Code.Mod.ModInfo::id
+read|Assets.Code.Mod.ModInfo::isLoaded|instance System.Boolean Assets.Code.Mod.ModInfo::isLoaded
+read|Assets.Code.Mod.ModInfo::modName|instance System.String Assets.Code.Mod.ModInfo::modName
+read|Assets.Code.Mod.ModInfo::on|instance System.Boolean Assets.Code.Mod.ModInfo::on
+read|Assets.Code.Mod.ModInfo::path|instance System.String Assets.Code.Mod.ModInfo::path
+read|Assets.Code.Mod.ModInfo::type|instance System.Int32 Assets.Code.Mod.ModInfo::type
+read|Assets.Code.Mod.ModMgr::LoadingMods|instance System.Boolean Assets.Code.Mod.ModMgr::LoadingMods
+read|Assets.Code.Mod.ModMgr::mods|instance System.Collections.Generic.List`1<Assets.Code.Mod.ModInfo> Assets.Code.Mod.ModMgr::mods
+read|Assets.Code.Run.Events.EventRunEnded::Trigger|static System.Void Assets.Code.Run.Events.EventRunEnded::Trigger(Assets.Code.Run.RunEndType,Assets.Code.Boss.BossDefinition,Assets.Code.Game.ScoreInstance,System.Int32)
+read|Assets.Code.Run.RunBhv::EndRun|instance System.Void Assets.Code.Run.RunBhv::EndRun(Assets.Code.Run.RunEndType)
+read|Assets.Code.Run.RunManager::HandleEventRunGameOver|instance System.Void Assets.Code.Run.RunManager::HandleEventRunGameOver(Assets.Code.Run.Events.EventRunGameOver)
+read|Assets.Code.Skill.Events.EventSkillFinalizeResults::Trigger|static System.Void Assets.Code.Skill.Events.EventSkillFinalizeResults::Trigger(Assets.Code.Skill.SkillCalculation/SkillResult,System.Int32,Assets.Code.Combat.BattleTurnType)
+read|Assets.Code.Stress.Events.EventStressTriggerApplied::Trigger|static System.Void Assets.Code.Stress.Events.EventStressTriggerApplied::Trigger(System.String,System.Boolean)
+read|Assets.Code.Token.Events.EventTokenAdded::Trigger|static System.Void Assets.Code.Token.Events.EventTokenAdded::Trigger(System.UInt32,System.String,Assets.Code.Source.SourceType,System.String,System.Int32,System.Boolean,System.Boolean,System.Boolean)
+read|Assets.Code.Token.Events.EventTokenConsumed::Trigger|static System.Void Assets.Code.Token.Events.EventTokenConsumed::Trigger(Assets.Code.Token.TokenConsumeType,System.UInt32,System.String)
+read|Assets.Code.Token.Events.EventTokenNegated::Trigger|static System.Void Assets.Code.Token.Events.EventTokenNegated::Trigger(System.UInt32,System.String,System.String,Assets.Code.Source.SourceType,System.String,System.Boolean,System.Boolean,System.Boolean)
+read|Assets.Code.Token.Events.EventTokenRemoved::Trigger|static System.Void Assets.Code.Token.Events.EventTokenRemoved::Trigger(Assets.Code.Actor.ActorInstance,Assets.Code.Token.TokenDefinition,Assets.Code.Source.SourceType,System.String,System.UInt32,System.Boolean)
+read|Assets.Code.Token.Events.EventTokenReplaced::Trigger|static System.Void Assets.Code.Token.Events.EventTokenReplaced::Trigger(System.UInt32,System.String,System.String,System.String,Assets.Code.Source.SourceType,System.String,System.Boolean,System.Boolean,System.Boolean)
+read|Assets.Code.UI.ActorInfoUiBhv::m_HealthBarObj|instance UnityEngine.RectTransform Assets.Code.UI.ActorInfoUiBhv::m_HealthBarObj
+read|Assets.Code.UI.Canvases.AcademicViewUiBhv::m_enemyResistancePosition|instance UnityEngine.Transform Assets.Code.UI.Canvases.AcademicViewUiBhv::m_enemyResistancePosition
+read|Assets.Code.UI.CombatActorHitboxBhv::m_CachedActorBhv|instance Assets.Code.Actor.ActorBhv Assets.Code.UI.CombatActorHitboxBhv::m_CachedActorBhv
+read|Assets.Code.UI.CombatActorHitboxBhv::m_hitboxImage|instance UnityEngine.UI.Image Assets.Code.UI.CombatActorHitboxBhv::m_hitboxImage
+read|Assets.Code.UI.DungeonConfirmationDialogBhv::Show|instance System.Void Assets.Code.UI.DungeonConfirmationDialogBhv::Show(System.Action,System.Action,System.Int32,System.Collections.Generic.IReadOnlyList`1<Assets.Code.Loot.LootPreRoll>)
+read|Assets.Code.UI.SkillButtonBhv::m_ButtonBhv|instance UnityEngine.UI.Button Assets.Code.UI.SkillButtonBhv::m_ButtonBhv
+read|Assets.Code.Utils.Singleton`1::m_instance|static T Assets.Code.Utils.Singleton`1::m_instance
+rules|sha256|c0f7e40d9c8151577b771d702f1204f7744d2d8e29f1d65758c0d13b2360e04f

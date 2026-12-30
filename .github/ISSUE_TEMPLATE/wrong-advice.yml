@@ -1,0 +1,24 @@
+name: 错误建议 / Incorrect advice
+description: "建议不可执行、目标不对，或对战斗机制的解释有误。 / The advice cannot be used, targets the wrong unit or explains the wrong mechanic."
+title: "[建议] "
+body:
+  - type: markdown
+    attributes:
+      value: "如顾问提供问题记录导出，请附上你检查过的记录。请勿上传存档、账号、令牌或含个人路径的原始日志。 / Attach a reviewed issue export if available. Keep saves, account details, tokens and raw logs with personal paths private."
+  - type: input
+    id: versions
+    attributes:
+      label: "游戏和顾问版本 / Game and advisor versions"
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: "所在章节、敌人、建议的动作和实际结果 / Chapter, enemy, recommended action and observed outcome"
+      description: "请写清站位、技能或目标，以及你预期的行为。附截图前请遮盖个人信息。 / Give positions, skills or targets and what you expected. Redact personal information in screenshots."
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: "脱敏的问题记录（可选） / Redacted issue export (optional)"

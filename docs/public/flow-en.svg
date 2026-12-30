@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="How a move is chosen">
+<rect width="900" height="132" rx="10" fill="#fcfcfb"/>
+<rect x="12" y="28" width="156" height="64" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="90" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b0b0b">Read the fight</text>
+<text x="90" y="76" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#52514e">positions, HP, skills</text>
+<path d="M173 54 L185 60 L173 66 Z" fill="#6b6a65"/>
+<rect x="192" y="28" width="156" height="64" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="270" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b0b0b">Try moves</text>
+<text x="270" y="76" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#52514e">simulate on a copy</text>
+<path d="M353 54 L365 60 L353 66 Z" fill="#6b6a65"/>
+<rect x="372" y="28" width="156" height="64" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="450" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b0b0b">Play ahead</text>
+<text x="450" y="76" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#52514e">depends on the fight</text>
+<path d="M533 54 L545 60 L533 66 Z" fill="#6b6a65"/>
+<rect x="552" y="28" width="156" height="64" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="630" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b0b0b">Choose a move</text>
+<text x="630" y="76" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#52514e">odds or boss tactics</text>
+<path d="M713 54 L725 60 L713 66 Z" fill="#6b6a65"/>
+<rect x="732" y="28" width="156" height="64" rx="8" fill="#eef4fc" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="810" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#0b0b0b">Show the move</text>
+<text x="810" y="76" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#52514e">mark or auto-play</text>
+<text x="450" y="116" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#52514e">Regular and guardian fights usually compare simulated results. Lairs and most chapter bosses use special tactics.</text>
+</svg>
